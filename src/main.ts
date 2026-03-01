@@ -1,5 +1,11 @@
 import { createApp } from 'vue'
+import { MotionPlugin } from '@vueuse/motion'
 import './style.css'
+import '@fontsource-variable/outfit/index.css'
 import App from './App.vue'
+import router from './router'
 
-createApp(App).mount('#app')
+const app = createApp(App)
+app.use(MotionPlugin)
+app.use(router)
+app.mount('#app')
